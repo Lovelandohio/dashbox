@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashbox installer</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+body{font:16px system-ui,sans-serif;background:#0b1020;color:#e6ecff;margin:0;padding:24px;line-height:1.5}
+main{max-width:640px;margin:auto}h1{margin:0 0 4px}h2{color:#6ec6ff;font-size:18px;margin-top:28px}
+.box{background:#16203d;border:1px solid #2a3a66;border-radius:10px;padding:16px;margin:16px 0}
+small{color:#8fa3c7}
+</style></head><body><main>
+<h1>Dashbox</h1>
+<p>A weather, internet and desk dashboard for an ESP32 touch-screen board. Free for personal use.</p>
+<div class="box">
+<h2 style="margin-top:0">Install on your board</h2>
+<ol>
+<li>Plug the board into this computer with a USB cable that carries data.</li>
+<li>Use Chrome or Edge on a computer (Firefox, Safari and phones can not do this).</li>
+<li>Click the button, pick the board's port, and wait a few minutes. Do not unplug it.</li>
+</ol>
+<esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+<p><small>This erases the board and installs Dashbox version 216. For a board that already runs Dashbox, use its own update page instead (see below).</small></p>
+</div>
+<h2>Board</h2>
+<p>Elecrow / LCDwiki E32R28T, 2.8 inch ESP32-32E display module (240x320, touch, 4 MB flash).</p>
+<h2>After install</h2>
+<p>The board starts a setup screen. Pick your WiFi on the display. Then open <b>http://dashbox-xxxx.local</b> (the name is shown on the display) to change settings.</p>
+<h2>Updating a board that already runs Dashbox</h2>
+<p>Download <a href="dashbox-update.bin">dashbox-update.bin</a>, open <b>http://&lt;your board&gt;.local/update</b>, and choose that file. Your settings are kept.</p>
+<p><small>Provided as is, with no warranty. Created by Todd Hoffman. Weather data from Open-Meteo.com (CC BY 4.0).</small></p>
+</main></body></html>
