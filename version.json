@@ -1,8 +1,8 @@
 {
- "build": 234,
- "version": "1.0.6",
- "notes": "weather data and firmware updata",
- "size": 1862464,
- "sig": "MEYCIQC2h2VIYiko7IYfRU7rzWFoC/LgFtxG5cS8fM5ufaHntwIhAM4NKTI8V6yov7XEiAwKfB2XLIV83ElQoLGoFft7y7TD",
- "sha256": "be7fb127c9be9d57c0b9aee6824fa289e6c9f23123466cff1705e84a692d2864"
+ "build": 236,
+ "version": "1.0.8",
+ "notes": "added online update option from webpage",
+ "size": 1862752,
+ "sig": "MEUCIQC67GikxtANJx9810e9U8A1xWlRIe8aDE1Iq4EgriijOwIgIuvmF+kdDN8WuEVRwKTBwgue6/r4gAJYNq751aFY6+4=",
+ "sha256": "e54114c680d8ac546618314c8fb68dc22b815f4c8817cd25c2a2dd6197381b2e"
 }
