@@ -1,8 +1,8 @@
 {
- "build": 230,
- "version": "1.0.2",
- "notes": "Firmware screen",
- "size": 1851888,
- "sig": "MEUCIQDBI6j1R0kO/FbgoQCM3/6+jBagIEd+Zqat3TKbruslVAIgYflls6pV8Ma7/8cMwsFVwhvhzdvlE/Q11ugxNcpEE1Y=",
- "sha256": "1e7f38d99a7eb5c7e6771fb2314f8da21a797479b585b33e3f549d1020e9b8d5"
+ "build": 234,
+ "version": "1.0.6",
+ "notes": "weather data and firmware updata",
+ "size": 1862464,
+ "sig": "MEYCIQC2h2VIYiko7IYfRU7rzWFoC/LgFtxG5cS8fM5ufaHntwIhAM4NKTI8V6yov7XEiAwKfB2XLIV83ElQoLGoFft7y7TD",
+ "sha256": "be7fb127c9be9d57c0b9aee6824fa289e6c9f23123466cff1705e84a692d2864"
 }
