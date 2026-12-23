@@ -1,8 +1,8 @@
 {
- "build": 236,
- "version": "1.0.8",
- "notes": "added online update option from webpage",
- "size": 1862752,
- "sig": "MEUCIQC67GikxtANJx9810e9U8A1xWlRIe8aDE1Iq4EgriijOwIgIuvmF+kdDN8WuEVRwKTBwgue6/r4gAJYNq751aFY6+4=",
- "sha256": "e54114c680d8ac546618314c8fb68dc22b815f4c8817cd25c2a2dd6197381b2e"
+ "build": 237,
+ "version": "1.0.9",
+ "notes": "update",
+ "size": 1863424,
+ "sig": "MEUCIHOpVEjVex+lSQdemOe4NfqxQQpFMMRPDqhlitdwU6xMAiEA4/EtlcVq72Cy2ui9BGsKul9hsFWgHrMBEn4GrQdWc6g=",
+ "sha256": "0af9525af5376d72efc01134f4b2063593239126480a70caaea33b71f1cc3bcd"
 }
