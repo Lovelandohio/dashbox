@@ -1,8 +1,8 @@
 {
- "build": 228,
- "version": "1.0",
- "notes": "Firmware screen",
+ "build": 229,
+ "version": "1.0.1",
+ "notes": "Test update",
  "size": 1851872,
- "sig": "MEYCIQClH5kCeHjF3k6oHGc6g8sxrPoDDxVn+nVPqhd5l15cxAIhAMPgq4GPJLb2jXvC6bm1KF4HSkldzqFpFPkK7MMt9ziq",
- "sha256": "5942a6a74923fb72b7e4a532bba53e2124d7618b67c821e053798005adb81cfa"
+ "sig": "MEUCIHJZwN+Y8LgUHlRoQDsDW54NtkVltnhYoh31RXzqcdrbAiEA1QBV4NfRArqQp5m0cjeUZ7tJpf7uR+nEKVuVATEXEVU=",
+ "sha256": "5acbf64b8b119611c117d83f34b067759fdce6ffd6eee68f4fb4ffafb4476b7f"
 }
