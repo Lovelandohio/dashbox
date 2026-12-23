@@ -1,11 +1,16 @@
 {
   "name": "Dashbox",
-  "version": "216",
+  "version": "228",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
-      "parts": [ { "path": "dashbox.bin", "offset": 0 } ]
+      "parts": [
+        {
+          "path": "dashbox.bin",
+          "offset": 0
+        }
+      ]
     }
   ]
 }
