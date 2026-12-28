@@ -1,8 +1,8 @@
 {
- "build": 306,
- "version": "1.0.78",
+ "build": 307,
+ "version": "1.0.79",
  "notes": "update",
- "size": 1942064,
- "sig": "MEUCIEbB709rReR7JAeyK5cBeMol8GwI3+AAtiMuSZlibs/yAiEA4hlPa2TGe8ymHW8f/rVNLo4awCPs+AQHcKoPXaqaMtg=",
- "sha256": "09a1db39ddb9df9f021ff1564b69d9c48f4390939afdda855471b712ee02068f"
+ "size": 1942224,
+ "sig": "MEUCIQDKK35JXP9YweegJAy/f/3oseXkk8rGGFB6qrrw8Nw4BgIgZPFyzF6ZGJG2l4X06dA29KU39UiRra7fAA84Ms//CHw=",
+ "sha256": "b8a5e2f2d465c95e9921a9beb331fdac8d14c6cc16c21beab94fecee801d52dc"
 }
