@@ -1,6 +1,6 @@
 {
   "name": "Dashbox",
-  "version": "310",
+  "version": "312",
   "new_install_prompt_erase": false,
   "builds": [
     {
