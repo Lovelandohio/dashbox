@@ -18,12 +18,30 @@ small{color:#8fa3c7}
 <li>Click the button, pick the board's port, and wait a few minutes. Do not unplug it.</li>
 </ol>
 <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
-<p><small>This erases the board and installs Dashbox version 216. For a board that already runs Dashbox, use its own update page instead (see below).</small></p>
+<p><small>This erases the board and installs the latest Dashbox. For a board that already runs Dashbox, use its own update page instead (see below).</small></p>
 </div>
+<h2>What it does</h2>
+<p>Every item is its own touch screen. Tap to flip between screens, or let it rotate. You choose which screens appear, their order and how long each stays up.</p>
+<ul>
+<li><b>Weather:</b> current conditions, next 12 hours, details, weather history, normals for your area, other cities, forecast heads-up and severe weather alerts. Data from Open-Meteo, so no key is needed.</li>
+<li><b>Internet and network:</b> connection status with an outage log, ping graphs, your own list of sites to test, speed test and public IP.</li>
+<li><b>3D printer (Bambu Lab):</b> live progress and temperatures, AMS filament colors, humidity and amount left, print stats and history, and finished or problem alerts.</li>
+<li><b>News and local:</b> RSS headlines, town events from calendar links, a photo slideshow from the SD card and a fishing screen.</li>
+<li><b>Money and travel:</b> your stocks, market movers, airfare tracking for your routes (nonstop only or any, one way or round trip, with the 4 cheapest days to fly) and planes overhead. These need your own free keys.</li>
+<li><b>Sky and space:</b> space station, planets and moon, sky events, asteroids and satellite passes.</li>
+<li><b>Ham radio:</b> band conditions and ratings.</li>
+<li><b>Clock:</b> clock, timers, stopwatch and daily alarms with the speaker.</li>
+<li><b>Sensors (optional):</b> indoor temperature, humidity and pressure from an AHT20 and BMP280, plus a Rooms and sensors screen for small WiFi sensor boards in other rooms.</li>
+<li><b>Several Dashboxes:</b> boards on the same network share the work and copy each other's data. One button copies settings.</li>
+<li><b>Care:</b> settings web page with built-in help, optional web password, nightly SD card backups, signed over-the-air updates, a diagnostics page, night dimming (or a light sensor on boards that have one) and automatic restarts.</li>
+</ul>
 <h2>Board</h2>
 <p>Elecrow / LCDwiki E32R28T, 2.8 inch ESP32-32E display module (240x320, touch, 4 MB flash).</p>
 <h2>After install</h2>
 <p>The board starts a setup screen. Pick your WiFi on the display. Then open <b>http://dashbox-xxxx.local</b> (the name is shown on the display) to change settings.</p>
+<h2>Weather history files</h2>
+<p>Questions? Read the <a href="faq.html">Dashbox FAQ</a>. It is the same help that is built into every Dashbox.</p>
+<p>The Weather history screen compares today with the past at your location. <a href="history.html">Build the files for your ZIP code</a> and copy them to the board's SD card.</p>
 <h2>Updating a board that already runs Dashbox</h2>
 <p>Download <a href="dashbox-update.bin">dashbox-update.bin</a>, open <b>http://&lt;your board&gt;.local/update</b>, and choose that file. Your settings are kept.</p>
 <p><small>Provided as is, with no warranty. Created by Todd Hoffman. Weather data from Open-Meteo.com (CC BY 4.0).</small></p>

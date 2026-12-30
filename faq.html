@@ -1,0 +1,178 @@
+<!doctype html>
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Dashbox FAQ</title>
+<script>try{if(localStorage.theme!=='dark')document.documentElement.classList.add('light')}catch(e){document.documentElement.classList.add('light')}</script>
+<style>:root{--bg:#0a1020;--card:#131d33;--line:#24324f;--tx:#eaf0ff;--dim:#8fa3c7;--ac:#4cc9f0;--good:#3ddc84;--warn:#ffb020;--bad:#ff5a5f;--fs:17px}*{box-sizing:border-box}body{margin:0 auto;padding:16px 14px 40px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:var(--fs);background:linear-gradient(#0a1020,#0d1830 45%,#0a1020) fixed;color:var(--tx);line-height:1.45}a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}h1,h2{margin:.3em 0}body{max-width:800px}h1{color:var(--ac)}h2{margin-top:28px;color:#ffb020}details{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:10px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:6px;color:var(--ac)}code{background:#0d1628;padding:1px 6px;border-radius:5px}
+/* ---- light "newsroom" theme (default; the Dark button switches back) ---- */
+html.light{--bg:#fff;--card:#fff;--line:#e0e0e0;--tx:#0c0c0c;--dim:#5f5f5f;--ac:#cc0000;--good:#0a7f3f;--warn:#a85d00;--bad:#c40000}
+html.light body{background:#f2f2f2;color:#0c0c0c;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;min-height:100vh}
+html.light a{color:#0c0c0c}html.light a:hover{color:#cc0000}
+html.light input,html.light select,html.light textarea{background:#fff;color:#0c0c0c;border:1px solid #bdbdbd;border-radius:4px}
+html.light button{background:#cc0000;color:#fff;border:1px solid #cc0000;border-radius:4px}
+html.light section{background:#fff;border:1px solid #e0e0e0;border-radius:4px;box-shadow:none}
+html.light section h3,html.light h1,html.light h2{color:#0c0c0c}
+html.light details{background:#fff;border-color:#e0e0e0}
+html.light table td{border-bottom:1px solid #e0e0e0}
+html.light header{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid #e0e0e0;box-shadow:none}
+html.light .brand{color:#cc0000;font-weight:900;font-size:1.5em;letter-spacing:-.025em}
+html.light .brand small{color:#5f5f5f;font-weight:500;letter-spacing:0}
+html.light nav a{color:#0c0c0c;font-weight:700}html.light nav a:hover{color:#cc0000}
+html.light nav button{background:#fff;color:#0c0c0c;border:1px solid #bdbdbd}
+html.light .tabs{background:#f2f2f2;border-bottom:2px solid #0c0c0c;gap:0;padding:0;margin:0 0 18px}
+html.light .tabs button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:#0c0c0c;font-weight:700;padding:12px 14px;box-shadow:none}
+html.light .tabs button:hover{color:#cc0000;background:none}
+html.light .tabs button.on{background:none;color:#cc0000;border-bottom-color:#cc0000;box-shadow:none}
+html.light .tabs .ti{display:none}
+html.light .card,html.light .tile,html.light .day,html.light .hr1,html.light .chip,html.light .game{background:#fff;border:1px solid #e0e0e0;border-radius:4px;box-shadow:none}
+html.light .card{border-top:3px solid var(--ac)}
+html.light .card:hover{transform:none;box-shadow:0 2px 10px #0002}
+html.light .card h3{color:#0c0c0c!important;font-weight:800}
+html.light .sec h2{color:#0c0c0c;border-left:4px solid #0c0c0c;padding-left:10px;font-size:1em;font-weight:800}
+html.light .sec h2:after{background:#0c0c0c;opacity:.15}
+html.light .row{border-bottom:1px solid #ececec}html.light .row .k,html.light .dim,html.light .sub{color:#5f5f5f}
+html.light .chip:before{background:#cc0000}html.light .chip small{color:#5f5f5f}
+html.light .alert{background:#cc0000;border-radius:0}
+html.light .hero{border-radius:4px;box-shadow:none;border:0;color:#fff}
+html.light .hero.day{background:linear-gradient(135deg,#1c4a86,#2b78b8 55%,#3a8fc7)}
+html.light .hero.night{background:linear-gradient(135deg,#0f1b3d,#1b2a5a 60%,#26356b)}
+html.light .hero .pill{background:#0a102055;border:1px solid #ffffff33;color:#fff}
+html.light .game{padding-top:28px}
+html.light .top{background:#f2f2f2f2}html.light code{background:#eee;color:#0c0c0c}html.light .hero .good{color:#8dffb8}html.light .hero .warn{color:#ffd27a}html.light .hero .bad{color:#ffb0b0}html.light summary{color:#0c0c0c}
+html.light .bar{background:#e8e8e8}
+html.light .hero .sub{color:#fff}
+html.light .day .rn,html.light .hr1 span{color:#0b5cad}
+html.light .day .lo,html.light .hr1 small,html.light .tile .lbl{color:#5f5f5f}
+html.light .day .hi,html.light .hr1 b,html.light .tile .big{filter:brightness(.72)}
+html.light canvas{background:#0d1628;border-radius:4px}
+html.light .game .st{border-top-color:#e0e0e0}html.light .game .lg{color:#5f5f5f}
+html.light .game.live{border-color:#cc0000}html.light .game.live .st{color:#cc0000}html.light .game.live .st:before{content:""}
+html.light .game.live .lg:before{content:"LIVE";background:#cc0000;color:#fff;padding:1px 6px;margin-right:8px;border-radius:2px}
+html.light .game.fin .st{color:#0a7f3f}
+</style>
+<p style="background:#25406e;color:#fff;border-radius:8px;padding:8px 12px;font-size:.9em">This is a copy of the help that is built into every Dashbox, for people who have not set one up yet. Where it says to open a settings page, that means the page on your own Dashbox, at <b>http://homehub.local/settings</b> (or the name you gave it). The copy on your own Dashbox always matches the firmware you are running.</p>
+<h1>Frequently asked questions</h1>
+<p><a href=/>Readings and graphs</a> &nbsp; <a href=/settings>Change settings</a> &nbsp; <a href=/sd>SD card files</a></p>
+
+<h2>This website</h2>
+<details><summary>What is on this website?</summary>
+The Home tab shows the weather, the internet and printer status and the forecast. The other tabs mirror the display screens: a tab appears only while its screen is in the auto rotate, in the same order as on the display. "All data" lists everything, Charts graphs any logged day, and the page refreshes itself every 5 seconds. Tap a card title to fold it; the choice is remembered. The A+ and A- buttons at the top change the text size.</details>
+<details><summary>How do I get a warning on this page?</summary>
+Leave the page open. A red message appears at the bottom and the tab title changes when a weather alert starts, the internet goes down or comes back, a print finishes, or the SD card has a problem. "Pop-up alerts" in the top bar also asks your browser for desktop notifications, but many browsers block those on plain http addresses, so the red message is the dependable one.</details>
+<details><summary>How do I change the WiFi?</summary>
+Only on the display: tap the WiFi icon next to the clock. Tap WIFI NAME to scan and pick your network from a list, then type the password.</details>
+<details><summary>Why does the website not open?</summary>
+Your computer must be on the same WiFi network. The address is on the display's Settings screen (<code>http://homehub.local</code> or the name you chose under Settings, System, Website name). If your computer does not resolve <code>.local</code> names, use the IP address shown there.</details>
+<details><summary>Is the website password protected?</summary>
+Not by default: anyone on your home network can open it and change settings. You can set an optional password (user name <code>dashbox</code>, 4 to 32 characters) next to Website name in the settings. It then covers every page, including the update and SD card pages. If you forget it, touch and hold the display for 4 seconds while powering on to clear it.</details>
+
+<h2>Getting around the display</h2>
+<details><summary>How do I change screens?</summary>
+Tap the bottom right corner for the next screen and the bottom left corner for the previous one. Tapping the title goes back to the weather screen. This works on every screen, including WiFi setup, Display, Screens order, Timers and printer editing. The WiFi icon next to the clock opens WiFi setup from every screen. On screens where you change things (WiFi setup, Display, Screens, Timers, and the printer while editing) the side edges only press buttons and never turn the page; use the top-right corner or the title instead.</details>
+<details><summary>What screens are there?</summary>
+Weather, Next 12 hours, Weather details, Weather history, Other cities, Photos, Clock and Timers, Internet (with its graphs and network checks), Fishing, 3D printer (with filament and stats), Ham radio (with extras and satellites), Planes overhead (with plane details), Stocks (with market movers and trending), Town events, Airfares, News, Sky &amp; space (with planets &amp; moon and sky events) and Firmware. Each can be hidden, moved or left out of the auto rotate on the Screens page. The setup screens (Settings, WiFi, Display, Screens) are never part of the rotation.</details>
+<details><summary>What is on the weather screen?</summary>
+The inside and outside temperature, humidity and pressure side by side (pressure is shown once, because the indoor sensor is matched to the weather service), the conditions, today's high, low and feels-like, and the 5-day forecast. A line along the bottom shows your connection rating and rotates short items you pick in the settings, plus the rain outlook and heads-ups when there are any. UV, air quality, sunrise and sunset are on Weather details; wind and rain chance by hour are on Next 12 hours.</details>
+<details><summary>What do the weather alerts do?</summary>
+Active National Weather Service alerts for your location (from api.weather.gov) appear as a banner on the weather screen. Tap it to read it.</details>
+
+<h2>Weather and sensors</h2>
+<details><summary>Where does the weather come from, and how do I set my location?</summary>
+Open-Meteo supplies the forecast, current conditions and air quality; no key is needed. The ZIP code gives a town, latitude and longitude (zippopotam.us). For your exact spot use Exact location on the <a href=/settings>settings page</a>: a street address (looked up once, not stored) or latitude and longitude. "Use ZIP center" goes back.</details>
+<details><summary>How do I show photos?</summary>
+Open <a href=/sd>SD card files</a>, choose photos under "Add photos for the Photos screen", pick Fit (whole picture, black bars) or Fill (crop), and press Add photos. Your browser shrinks each one to 320 x 240 and saves it in the photos folder on the card. The Photos screen then shows them one after another (change the seconds, or turn on shuffle, under Photos in the <a href=/settings>settings</a>); tap it for the next one. Delete a photo from the SD card files page. The screen stays up for the time set for it on the Screens page, so raise that if you want a longer slideshow. Use JPG or PNG; phone formats such as HEIC may need converting first.</details>
+<details><summary>How do I see the weather in other cities?</summary>
+Enter up to five 5-digit ZIP codes under Other cities on the <a href=/settings>settings page</a> and press Save. The Other cities screen lists each place with its temperature, high and low, conditions, rain chance and wind (the website tab adds humidity). It refreshes every 15 minutes, and a tap refreshes it now. It is separate from your home location, so your own weather, logs and charts do not change. The screen appears only once at least one ZIP code is set.</details>
+<details><summary>The time is wrong.</summary>
+The clock is set from the internet. Check the time zone in Setup or on the settings page, and that the display has WiFi.</details>
+<details><summary>How does it know rain is coming?</summary>
+It uses Open-Meteo's 15-minute rainfall forecast. When rain is due within 2 hours, the scrolling bottom line on the weather screen and the website show "Rain in ~N min", or "Raining, ends in ~N min" while it is raining.</details>
+<details><summary>What is the forecast heads-up?</summary>
+A one-line warning appears when today's or tomorrow's low is at or below your freeze limit, the high is at or above your heat limit, or gusts reach your gust limit. The limits are on the <a href=/settings>settings page</a> in your own units.</details>
+<details><summary>How do I connect the temperature, humidity and pressure sensor?</summary>
+Power off first. Sensor VDD and GND go to 3.3V and GND on the small connector marked 3.3V, IO35, GND. SDA goes to IO27, the bottom pin of the connector marked SPI. SCL goes to TXD on the connector marked UART. Never use the 5V pin. Go by the printed labels, not wire colors. The sketch finds a BMP280, BME280 or AHT20 + BMP280 by itself. A BMP280 gives temperature and pressure only; humidity needs a BME280 or AHT20. The Diagnostics page shows what was found, and the USB serial text stops once the sensor runs, though uploading still works.</details>
+<details><summary>Why is the indoor pressure the same as the outdoor pressure?</summary>
+The sensor is matched to the weather service's sea-level pressure (set your elevation or use the auto offset in the Indoor sensor settings), so the two agree and the number is shown once. The trend compares pressure now with about 3 hours ago, so it needs about 2 hours of readings first; until then the weather service trend is used. A fall of 2 hPa in 3 hours is flagged as a possible storm.</details>
+
+<h2>Internet monitor</h2>
+<details><summary>What does the internet monitor check?</summary>
+Every few seconds it pings the targets shown on the Network checks screen and records latency and packet loss. When they fail it works out whether the problem is WiFi, your router or the internet beyond it. An outage is a period when the checks fail; the Outages list shows when each started and how long it lasted. The connection rating summarizes recent latency, loss and outages.</details>
+<details><summary>Can I change which servers it checks?</summary>
+Yes. In the Internet checks section of the <a href=/settings>settings page</a> you can change the two ping servers, the DNS test name and the web check address (a name or IP, optionally with :port). Pick servers that are always up, or you will see false outages. Restore defaults puts back 1.1.1.1, 8.8.8.8 and Google's connectivity check.</details>
+<details><summary>How do I run a speed test?</summary>
+Use the Internet screen or "Run speed test" on the settings page. It downloads a test file from Cloudflare. A test also runs automatically every 3 hours, and each result is saved to <code>speed_YYYYMMDD.csv</code> and graphed on the Charts tab.</details>
+
+<h2>SD card</h2>
+<details><summary>What is saved to the SD card?</summary>
+One weather, one internet, one speed and one indoor sensor file per day (<code>weather_YYYYMMDD.csv</code> and so on), plus <code>prints.csv</code>, <code>fares.csv</code>, nightly settings backups, and a cache folder with the latest news, events, stocks and similar data so screens are not empty after a restart. Logs are kept 365 days; if the card has under 50 MB free, the oldest days go sooner.</details>
+<details><summary>How do I get files on and off the card?</summary>
+Open <a href=/sd>SD card files</a>. You can open folders, download any file, upload files (choose them or drag files or whole folders onto the page), create folders, rename and delete. Deleting a folder deletes everything inside it and asks you to type DELETE. While a large upload runs, the screen and touch pause.</details>
+<details><summary>Can I open the SD card in Windows File Explorer?</summary>
+Yes. In File Explorer type ftp://homehub.local (use your hub's own name, or its IP address) in the address bar and press Enter. The card shows up as a folder: copy files in and out, drag whole folders, rename and delete. Switch it off under Settings, SD card in Windows File Explorer. With a web password set, the user name is dashbox and the password is the web password. While a large file moves, the screen and touch pause. It only works on the same WiFi network.</details>
+<details><summary>What if the card is missing or full?</summary>
+The Settings screen on the display shows a red NO SD or SD FULL (under 100 MB or 5 percent free) and this website shows a red banner. Logging and backups stop while the card is missing.</details>
+<details><summary>How do I see other days on the charts?</summary>
+Open the Charts tab and pick a day. It graphs temperature, humidity, wind, pressure, the indoor sensor, latency, packet loss and speed tests. The <a href=/summary>Summary page</a> shows 7 or 30 days of highs, lows, wind, uptime, latency and outages.</details>
+<details><summary>No data or charts appear.</summary>
+Check that the SD card is inserted and formatted FAT32. Logging starts once the clock has been set from the internet.</details>
+
+<h2>Settings, backups and updates</h2>
+<details><summary>What can I change from the website?</summary>
+Everything on the <a href=/settings>settings page</a>: units, clock format, brightness and night dimming, ZIP code, time zone, screens and their order, printer details, keys, and more. You can also refresh the weather, run a speed test and restart the display. The one exception is WiFi, which is changed only on the display (Setup screen: tap a field, type, press Done), because a wrong password would cut the display off from this page.</details>
+<details><summary>What is backed up, and how do I restore it?</summary>
+All settings, including the WiFi password and your keys, are saved to the SD card every night at 2 AM as <code>settings_YYYYMMDD.json</code> (the last 14 are kept, and one is made at first start). Keep the card and the files private. To restore, use the Restore button on <a href=/sd>SD card files</a> (or "Restore selected" on the settings page); the display restarts. A new or erased board offers to restore from the card on its own. To move settings to another board without a card, use "Download settings file" and then "Load settings file" on the other board.</details>
+<details><summary>How do I update the firmware?</summary>
+Open the Firmware screen on the display to check for and install a signed update over the internet. Without internet, open the <a href=/update>update page</a>, export the compiled binary from the Arduino IDE (Sketch, Export Compiled Binary) and upload the plain <code>.ino.bin</code> file, not the <code>.merged.bin</code>. Your settings stay. If an upload fails, the old program keeps running.</details>
+<details><summary>Why does the hub restart by itself?</summary>
+Once a night (3 AM by default, under Reliability in the settings) it restarts to clear memory fragmentation, and also if free memory stays too low for a long time. It never does this while a timer, stopwatch or alarm is running, a print is running, or you are typing. The Diagnostics page shows "planned restart".</details>
+<details><summary>What if a check crashes the hub?</summary>
+The hub pauses the check that was running, shows a red banner at the top of this website, and keeps the last 10 crashes on the <a href=/diag>diagnostics page</a>. Press Re-enable in the banner to try that check again.</details>
+<details><summary>What happens to screens that are not in the rotation?</summary>
+A service whose screens are all hidden or out of the rotation stops making web requests about 10 minutes after you last looked at it and saves its last copy to the SD card. A screen you open by tapping is fetched again at once. Weather, the internet checks, the printer and airfares always run.</details>
+
+<h2>Display and screen order</h2>
+<details><summary>How does auto rotate work?</summary>
+It steps through the screens you tick, waiting the seconds you choose. A screen can have its own "Show N seconds", and an "Every N seconds" that brings it back on a schedule. A screen with several views shares its time between them. At power-up the weather screen stays until the internet connects. Touching the screen takes over. When a print finishes or fails, the printer screen jumps to the front until you acknowledge it.</details>
+<details><summary>How do I change the order of screens or hide one?</summary>
+On the display open the Screens page, tap a screen, and use Up, Down, Hide, Rotate or Skip, and Reset (a green dot means it is in the auto rotate). On the website use Screens and rotation on the settings page. A hidden screen is skipped, left out of the rotation, loses its website tab and moves to the bottom of the list; Show brings it back. The weather screen cannot be hidden.</details>
+<details><summary>How do night dimming and screen off work?</summary>
+On the Display screen or the settings page set day and night brightness and the dimming hours. With "Screen off" on, the backlight switches off during those hours; one touch wakes it for 30 seconds and does nothing else.</details>
+
+<h2>Clock, timers and speaker</h2>
+<details><summary>How do I use the clock, timers and alarms?</summary>
+The Clock screen shows the time, the date, the sunrise and sunset, and the indoor reading; tap it to open Timers. Timers has up to 3 countdowns, a stopwatch with laps and up to 6 daily alarms, also settable on the settings page. They ring even when the screen is dark. Tap Stop to end one or Snooze to repeat it (alarm 9 minutes, timer 1 minute).</details>
+<details><summary>What does the speaker do?</summary>
+It rings timers and alarms and plays a tune when the Bambu printer finishes, fails, pauses or reports an error. It can also beep for internet down or up and for storm warnings (off by default). Quiet hours silence only the automatic alerts. Use Test sound to set the volume in the <b>speaker settings</b>.</details>
+
+<h2>3D printer</h2>
+<details><summary>How does the printer screen work?</summary>
+The display talks directly to your Bambu printer over your network (no cloud). Enter the printer's IP address, serial number and LAN access code from the printer's network settings. It checks about once a minute and shows progress, temperatures, layers and time left. When a print finishes, fails, pauses or errors, the screen pops up until you tap to acknowledge it.</details>
+<details><summary>What are the Filament and Print stats screens?</summary>
+Filament shows the AMS spools: colour, material, remaining amount and humidity (some values depend on what the printer reports). Print stats shows total prints, success rate (finished against finished plus failed), total and average time, this month, and the longest print. Every finished, failed or cancelled print is logged to <code>prints.csv</code> and listed on the main page.</details>
+
+<h2>Planes, stocks, airfares, news and events</h2>
+<details><summary>How do the planes work?</summary>
+Every few minutes the display asks adsb.lol, a free community service, for aircraft within your chosen radius and shows the four nearest with callsign, type, distance, direction and altitude. Aircraft on the ground are left out. adsb.lol limits each address to 500 checks a day, so checks are spaced out; if "daily limit reached" shows, the display waits 30 minutes. A free adsb.lol key raises the limit, and the settings let you choose the hours to check. The screen joins the rotation only while something is overhead.</details>
+<details><summary>What does the Plane details screen show, and where do from and to come from?</summary>
+It shows one aircraft in detail: a drawing, callsign, route and airline when known, model, registration, altitude, speed, climb rate, heading, distance and direction. It steps to the next aircraft every 6 seconds (tap to go sooner), and a squawk of 7500, 7600 or 7700 shows in red. Aircraft do not broadcast where they are going, so routes come from the adsbdb schedule database and are remembered for 3 hours; private, military and some cargo flights show "route unknown".</details>
+<details><summary>How do I add stocks?</summary>
+In the <a href=/settings>settings page</a> enter up to twelve US stock or ETF symbols separated by commas and your free Finnhub key, then Save. Without a key the Stocks screen stays hidden. Prices are the latest trade (up to 15 minutes delayed), refreshed every 90 seconds, and the change is from the previous close. Indexes such as <code>^GSPC</code> are not on the free plan; use SPY or DIA. Tap the screen to flip to Market movers and Trending (from Alpha Vantage, free key, refreshed about every 75 minutes). Treat all of it as a glance, not advice.</details>
+<details><summary>How does the airfare tracker work?</summary>
+Every day (or less often if you choose) the display asks SerpApi, which reads Google Flights, for the cheapest fare on each route over the next 90 days. Make a free account at serpapi.com, paste the key into the Airfare tracker section of the <a href=/settings>settings page</a>, and add up to eight routes by airport code (for example CVG to LAX), one way or a 7-day round trip. The Fares screen shows the cheapest price, its day, the airline, the change since the last check and the lowest seen.</details>
+<details><summary>How many searches does it use, and what does "no fares found" mean?</summary>
+One search per route per day, plus one for airlines whenever the cheapest day or price changes. Checking every 2 days without airline lookups is about 15 a month per route; three routes daily is roughly 90 to 180. The free plan allows 250 a month and the display stops at 245. "Check fares now" uses one per route each time. "No fares found" means Google had no price for that route; it tries again the next day. "Clear history" removes a route's saved fares.</details>
+<details><summary>How do I get news and local events?</summary>
+News: paste up to three RSS or Atom feed links into News headlines on the <a href=/settings>settings page</a>. The newest 12 headlines are shown 4 at a time (tap for the next 4) and refresh every 20 minutes. Look for an RSS icon on a news site; NASA's feed is <code>https://www.nasa.gov/feed/</code>. Events: paste up to three public calendar links ending in <code>.ics</code> (look for "Subscribe" or "iCal" on a town, library, school or team site; in Google Calendar use the public iCal address). The next 5 upcoming events show, refreshed every 2 hours, and repeating events are expanded for 90 days. Both screens appear only when there is something to show.</details>
+
+<h2>Sky and space</h2>
+<details><summary>What do the Sky screens show?</summary>
+Sky: the moon phase, the ISS distance (it is above your horizon when under about 1,370 miles; this screen does not predict passes), the next two rocket launches and the three biggest earthquakes of the last day. Planets &amp; moon: the Moon and the five naked-eye planets with when each is best placed tonight, worked out on the hub with no internet. Sky events: the next asteroid flybys (NASA JPL), the next two meteor showers and the next two eclipses from a built-in table to 2029; check timeanddate.com for exact eclipse times for your spot.</details>
+
+<h2>Ham radio and fishing</h2>
+<details><summary>What does the Ham radio screen show?</summary>
+UTC time, solar flux, Kp and A indices, solar wind, a rough day and night outlook for the bands you pick, and sunrise and sunset in UTC. The figures come from NOAA and refresh every 30 minutes; tap to refresh. The band ratings use only solar flux and Kp, so treat them as a hint. Ham extras adds X-ray flare level, sunspot number, solar wind Bz, your grid square and nearby Parks on the Air activators, and, if you enter your callsign, how many stations heard you in the last hour (PSKReporter). Satellites shows passes and needs a free N2YO key.</details>
+<details><summary>What does the Fishing screen show?</summary>
+A solunar-style outlook: best-bite periods of about 2 hours when the moon is overhead or underfoot, and good-bite periods of about 1 hour at moonrise and moonset, adjusted for pressure trend and wind. It is a guide, not a guarantee.</details>
+
+<h2>Troubleshooting</h2>
+<details><summary>The touch screen is not responding.</summary>
+Tap firmly and release. If it misbehaves after a change, restart the display from the settings page or press the reset button.</details>
