@@ -1,8 +1,8 @@
 {
- "build": 355,
- "version": "1.0.127",
- "notes": "screen transitions",
- "size": 1932496,
- "sig": "MEYCIQC1rgdT7FedTl0NtsV9ByHxBK7MRYNCguN8o4VsmR8ThQIhAPhkTtYeAqA0f/clud95ZUdglspNX1ZPQSgIM3H5SzEv",
- "sha256": "ec4875d4cf0035be24e09b26b9d590235000bc604d8d0b20241b602b00b15683"
+ "build": 358,
+ "version": "1.0.130",
+ "notes": "update for screen transitions",
+ "size": 1933872,
+ "sig": "MEYCIQDX2DMEm87eD/RbeLGvW7NajA4WlWPLu9hcjBCPfcXhJAIhANvOToqN2AKQXWqub7UMX2v3nLAV1mqtLZGh0Kt+Eq77",
+ "sha256": "f796d86580bebadad17e5da3a2757427a547fdf19529b00d54a063d73c775cb6"
 }
