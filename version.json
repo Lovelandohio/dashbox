@@ -1,8 +1,8 @@
 {
- "build": 345,
- "version": "1.0.117",
- "notes": "update",
- "size": 1913232,
- "sig": "MEQCIAWQtb/JVIxl72smyitL7zJfo+MJ9pHCgSKwU9wBxeLbAiA7/qpLXT5rreopMNRz815ZGFWSWr+IeNoov6EWL18MGw==",
- "sha256": "6f21db8ebddde0fb7a5a39f9db43fd95677e779b222b1b12e85350d611d6edd6"
+ "build": 353,
+ "version": "1.0.125",
+ "notes": "updates. Brandon suggestions and more",
+ "size": 1931760,
+ "sig": "MEUCIQCQy7AZwCTjUJA0Stn47hT73JLzKAfaAb6+WLjhRA4ONQIgdb+RnIS8vJqY9Bw2/QXhSPt5Ngx5QpwUgjp+O7XMi3M=",
+ "sha256": "5467964bfd6aac8c198e4182f527294f15af8d24b32929889fc6c09015984f4b"
 }
